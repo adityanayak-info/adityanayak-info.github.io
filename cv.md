@@ -31,16 +31,18 @@ permalink: /cv/
      4. Replace FILE_ID_HERE in the src below with your actual file ID.
      5. Also update the "Download PDF" link above with your share URL.
      ═══════════════════════════════════════════════════════════ -->
+
 <div class="cv-actions">
-  <a class="btn btn-primary" href="https://drive.google.com/uc?export=download&id=1jLj-QKEA26HzIxcv7u5fYjkWutyF6sFL" target="_blank" rel="noopener">Download PDF</a>
+  <a class="btn btn-primary" href="https://drive.google.com/uc?export=download&id=1hJVTekfVQP8iBbtrOC0yV8LXAfe9sToL" target="_blank" rel="noopener">Download PDF</a>
 </div>
 
 <div class="cv-embed-wrap">
   <iframe
-    src="https://drive.google.com/file/d/1jLj-QKEA26HzIxcv7u5fYjkWutyF6sFL/preview"
+    src="https://drive.google.com/file/d/1hJVTekfVQP8iBbtrOC0yV8LXAfe9sToL/preview"
     title="Aditya Nayak — Curriculum Vitae"
     allow="autoplay"
     loading="lazy">
   </iframe>
 </div>
+
 *Last updated: November 2026*
