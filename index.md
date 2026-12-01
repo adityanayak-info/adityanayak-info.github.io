@@ -111,7 +111,7 @@ Coursework: Foundations in HCI; Public Interest Technology; Social Computing; Da
 **Master of Philosophy** · <strong>Centre for Comparative Politics and Political Theory, Jawaharlal Nehru University</strong> <br>
 Thesis: *'Artificial Intelligence and the Changing Forms of Work'* (2021)
 
-<div class="home-skills">
+<div class="home-skills" markdown="1">
 
 ## Skills & Methods
 
