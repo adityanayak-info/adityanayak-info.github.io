@@ -1221,6 +1221,14 @@ hr.profile-rule {
 
   .left-sidebar { display: none; }
 
+  body.home .left-sidebar {
+    display: block;
+    width: 100%;
+    order: 2;
+  }
+
+  body.home .home-skills { display: none; }
+
   .sk-b-tool-name { display: none; }
 
   .sk-c-grid { grid-template-columns: 1fr; }
