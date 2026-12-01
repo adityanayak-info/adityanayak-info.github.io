@@ -60,7 +60,7 @@ permalink: /teaching/
     <ul class="tl-course-list">
       <li>Political Theory</li>
       <li>Public Opinion and Survey Research</li>
-      <li>Legal Literacy</li>
+      <li>Public Policy</li>
       <li>Comparative Politics</li>
       <li>Dilemmas in Politics</li>
       <li>Globalization and Political Economy</li>
