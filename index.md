@@ -6,7 +6,7 @@ permalink: /
 <div class="home-projects">
 <h2>Research</h2>
 <p class="home-projects-intro">
-My work develops <em>participatory design for responsible technologies</em> across three registers: participatory action research designing for community participation in public sector AI, the study of how people build resilience to sustain individual and collective agency amid technological reconfiguration, and the epistemological foundations of technology underlying the empirical work.
+My work develops participatory design for responsible technologies, through action research on community participation in public sector AI and studies of how people sustain individual and collective agency amid technological change.
 </p>
 
 <details class="hp-row">
@@ -60,7 +60,7 @@ My work develops <em>participatory design for responsible technologies</em> acro
   <img class="diagram-full" src="{{ '/assets/img/researchbackground_details.svg' | relative_url }}" alt="Research background diagram with full detail" aria-hidden="true">
 </div>
 
-My work operationalizes philosophy and social theory for participatory design and system building. This constitutes my research methodology as well as my approach to empirical problems in HCI, primarily those dealing with responsible technology development and deployment.
+Philosophy and social theory ground both my methodology and my approach to empirical problems in HCI. I operationalize them for participatory design and system building, primarily in responsible technology development and deployment.
 
 
 <!--
