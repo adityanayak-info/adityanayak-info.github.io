@@ -22,10 +22,7 @@ permalink: /projects/
 ## Research Projects
 
 <p class="projects-intro">
-  My work develops <em>participatory design for responsible technologies</em> across three
-  registers: participatory action research designing for community participation in public sector AI,
-  the study of how people build resilience to sustain individual and collective agency amid technological reconfiguration, and the
-  epistemological foundations of technology underlying the empirical work.
+  My work develops participatory design for responsible technologies. It spans action research on community participation in public sector AI, studies of how people sustain individual and collective agency amid technological change, and the philosophy of technology that grounds both.
 </p>
 
 
